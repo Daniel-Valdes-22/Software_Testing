@@ -1,15 +1,8 @@
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
 <suite name="NPS.gov Suite" verbose="1">
-    <test name="National Park Service end-to-end">
+    <test name="National Park Service">
         <classes>
-            <class name="org.example.Main$HomepageSmokeTests"/>
-            <class name="org.example.Main$HeaderTests"/>
-            <class name="org.example.Main$HeroAndStoriesTests"/>
-            <class name="org.example.Main$DiscoverSectionTests"/>
-            <class name="org.example.Main$AudiencePromoTests"/>
-            <class name="org.example.Main$FindAParkTests"/>
-            <class name="org.example.Main$SearchTests"/>
-            <class name="org.example.Main$FooterTests"/>
+            <class name="org.example.Main"/>
         </classes>
     </test>
 </suite>
