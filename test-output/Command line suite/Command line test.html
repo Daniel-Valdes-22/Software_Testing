@@ -1,0 +1,279 @@
+<html>
+<head>
+<title>TestNG:  Command line test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Command line test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>40/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Nov 27 22:28:55 EST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>65 seconds (65541 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='org.example.Main$FooterTests.appStoreBadgeIsPresent()'><b>appStoreBadgeIsPresent</b><br>Test class: org.example.Main$FooterTests<br>Test method: The App Store badge points at the NPS app</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$FooterTests@754ba872</td></tr>
+<tr>
+<td title='org.example.Main$SearchTests.blankSearchStaysOnTheHomepage()'><b>blankSearchStaysOnTheHomepage</b><br>Test class: org.example.Main$SearchTests<br>Test method: A blank search does not leave the homepage</td>
+<td></td>
+<td>1</td>
+<td>org.example.Main$SearchTests@e25b2fe</td></tr>
+<tr>
+<td title='org.example.Main$DiscoverSectionTests.discoverHeadingIsVisible()'><b>discoverHeadingIsVisible</b><br>Test class: org.example.Main$DiscoverSectionTests<br>Test method: The discover section names the national parks</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$DiscoverSectionTests@4667ae56</td></tr>
+<tr>
+<td title='org.example.Main$AudiencePromoTests.discoverHistoryPromoOpensHistory()'><b>discoverHistoryPromoOpensHistory</b><br>Test class: org.example.Main$AudiencePromoTests<br>Test method: Discover History opens the history page</td>
+<td></td>
+<td>1</td>
+<td>org.example.Main$AudiencePromoTests@77cd7a0</td></tr>
+<tr>
+<td title='org.example.Main$AudiencePromoTests.exploreNaturePromoOpensNature()'><b>exploreNaturePromoOpensNature</b><br>Test class: org.example.Main$AudiencePromoTests<br>Test method: Explore Nature opens the nature page</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$AudiencePromoTests@77cd7a0</td></tr>
+<tr>
+<td title='org.example.Main$HeroAndStoriesTests.featuredStoriesHeadingIsVisible()'><b>featuredStoriesHeadingIsVisible</b><br>Test class: org.example.Main$HeroAndStoriesTests<br>Test method: Featured Stories heading is visible</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$HeroAndStoriesTests@1a968a59</td></tr>
+<tr>
+<td title='org.example.Main$HeroAndStoriesTests.featuredStoriesOfferAtLeastFourArticles()'><b>featuredStoriesOfferAtLeastFourArticles</b><br>Test class: org.example.Main$HeroAndStoriesTests<br>Test method: At least four featured stories link to NPS articles</td>
+<td></td>
+<td>1</td>
+<td>org.example.Main$HeroAndStoriesTests@1a968a59</td></tr>
+<tr>
+<td title='org.example.Main$FindAParkTests.findAParkLinkPointsAtTheFinder()'><b>findAParkLinkPointsAtTheFinder</b><br>Test class: org.example.Main$FindAParkTests<br>Test method: Find a Park points at the park finder</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$FindAParkTests@204f30ec</td></tr>
+<tr>
+<td title='org.example.Main$FindAParkTests.findAParkPageLoads()'><b>findAParkPageLoads</b><br>Test class: org.example.Main$FindAParkTests<br>Test method: Find a Park page loads the park search tool</td>
+<td></td>
+<td>1</td>
+<td>org.example.Main$FindAParkTests@204f30ec</td></tr>
+<tr>
+<td title='org.example.Main$FindAParkTests.floridaPageListsBigCypress()'><b>floridaPageListsBigCypress</b><br>Test class: org.example.Main$FindAParkTests<br>Test method: Choosing Florida lists Big Cypress</td>
+<td></td>
+<td>1</td>
+<td>org.example.Main$FindAParkTests@204f30ec</td></tr>
+<tr>
+<td title='org.example.Main$FooterTests.footerLogoPointsHome()'><b>footerLogoPointsHome</b><br>Test class: org.example.Main$FooterTests<br>Test method: The footer logo returns home</td>
+<td></td>
+<td>2</td>
+<td>org.example.Main$FooterTests@754ba872</td></tr>
+<tr>
+<td title='org.example.Main$FooterTests.footerRegionIsVisible()'><b>footerRegionIsVisible</b><br>Test class: org.example.Main$FooterTests<br>Test method: The footer offers the NPS app</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$FooterTests@754ba872</td></tr>
+<tr>
+<td title='org.example.Main$SearchTests.footerSearchBoxIsReady()'><b>footerSearchBoxIsReady</b><br>Test class: org.example.Main$SearchTests<br>Test method: The footer keyword search box is ready</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$SearchTests@e25b2fe</td></tr>
+<tr>
+<td title='org.example.Main$SearchTests.footerSearchOffersBothScopes()'><b>footerSearchOffersBothScopes</b><br>Test class: org.example.Main$SearchTests<br>Test method: Footer search offers This Site and All NPS</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$SearchTests@e25b2fe</td></tr>
+<tr>
+<td title='org.example.Main$AudiencePromoTests.forEducatorsPromoOpensTeachers()'><b>forEducatorsPromoOpensTeachers</b><br>Test class: org.example.Main$AudiencePromoTests<br>Test method: For Educators opens the teachers page</td>
+<td></td>
+<td>1</td>
+<td>org.example.Main$AudiencePromoTests@77cd7a0</td></tr>
+<tr>
+<td title='org.example.Main$AudiencePromoTests.forKidsPromoOpensKids()'><b>forKidsPromoOpensKids</b><br>Test class: org.example.Main$AudiencePromoTests<br>Test method: For Kids opens the kids page</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$AudiencePromoTests@77cd7a0</td></tr>
+<tr>
+<td title='org.example.Main$AudiencePromoTests.fourAudiencePromosAreShown()'><b>fourAudiencePromosAreShown</b><br>Test class: org.example.Main$AudiencePromoTests<br>Test method: Four audience promos are on the homepage</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$AudiencePromoTests@77cd7a0</td></tr>
+<tr>
+<td title='org.example.Main$DiscoverSectionTests.getInvolvedOpensGetInvolvedPage()'><b>getInvolvedOpensGetInvolvedPage</b><br>Test class: org.example.Main$DiscoverSectionTests<br>Test method: Get Involved opens the get-involved page</td>
+<td></td>
+<td>3</td>
+<td>org.example.Main$DiscoverSectionTests@4667ae56</td></tr>
+<tr>
+<td title='org.example.Main$FooterTests.googlePlayBadgeIsPresent()'><b>googlePlayBadgeIsPresent</b><br>Test class: org.example.Main$FooterTests<br>Test method: The Google Play badge points at the NPS app</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$FooterTests@754ba872</td></tr>
+<tr>
+<td title='org.example.Main$HeroAndStoriesTests.heroCallToActionLeavesTheHomepage()'><b>heroCallToActionLeavesTheHomepage</b><br>Test class: org.example.Main$HeroAndStoriesTests<br>Test method: The hero call to action opens another NPS page</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$HeroAndStoriesTests@1a968a59</td></tr>
+<tr>
+<td title='org.example.Main$HeroAndStoriesTests.heroCreditsAParkPage()'><b>heroCreditsAParkPage</b><br>Test class: org.example.Main$HeroAndStoriesTests<br>Test method: The hero photo credit opens a park page</td>
+<td></td>
+<td>4</td>
+<td>org.example.Main$HeroAndStoriesTests@1a968a59</td></tr>
+<tr>
+<td title='org.example.Main$HeroAndStoriesTests.heroTitleIsVisible()'><b>heroTitleIsVisible</b><br>Test class: org.example.Main$HeroAndStoriesTests<br>Test method: The homepage hero shows a non-empty title</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$HeroAndStoriesTests@1a968a59</td></tr>
+<tr>
+<td title='org.example.Main$HomepageSmokeTests.homepageUsesHttps()'><b>homepageUsesHttps</b><br>Test class: org.example.Main$HomepageSmokeTests<br>Test method: The homepage is served over HTTPS on the official host</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$HomepageSmokeTests@5442a311</td></tr>
+<tr>
+<td title='org.example.Main$HomepageSmokeTests.lastUpdatedDateIsShown()'><b>lastUpdatedDateIsShown</b><br>Test class: org.example.Main$HomepageSmokeTests<br>Test method: The homepage shows a last-updated date</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$HomepageSmokeTests@5442a311</td></tr>
+<tr>
+<td title='org.example.Main$DiscoverSectionTests.learnAndExploreOpensLearnPage()'><b>learnAndExploreOpensLearnPage</b><br>Test class: org.example.Main$DiscoverSectionTests<br>Test method: Learn & Explore opens the learn page</td>
+<td></td>
+<td>2</td>
+<td>org.example.Main$DiscoverSectionTests@4667ae56</td></tr>
+<tr>
+<td title='org.example.Main$HeaderTests.logoReturnsHomeFromAnotherPage()'><b>logoReturnsHomeFromAnotherPage</b><br>Test class: org.example.Main$HeaderTests<br>Test method: The header logo returns to the homepage from an interior page</td>
+<td></td>
+<td>1</td>
+<td>org.example.Main$HeaderTests@548e7350</td></tr>
+<tr>
+<td title='org.example.Main$HeaderTests.logoTextReadsNationalParkService()'><b>logoTextReadsNationalParkService</b><br>Test class: org.example.Main$HeaderTests<br>Test method: The header brand reads National Park Service</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$HeaderTests@548e7350</td></tr>
+<tr>
+<td title='org.example.Main$HeaderTests.menuOpensOnYellowstonePage()'><b>menuOpensOnYellowstonePage</b><br>Test class: org.example.Main$HeaderTests<br>Test method: The menu opens and lists Plan Your Visit on a park page</td>
+<td></td>
+<td>3</td>
+<td>org.example.Main$HeaderTests@548e7350</td></tr>
+<tr>
+<td title='org.example.Main$HomepageSmokeTests.officialGovBannerIsShown()'><b>officialGovBannerIsShown</b><br>Test class: org.example.Main$HomepageSmokeTests<br>Test method: Opening the banner explains official .gov websites</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$HomepageSmokeTests@5442a311</td></tr>
+<tr>
+<td title='org.example.Main$DiscoverSectionTests.planYourVisitOpensPlanPage()'><b>planYourVisitOpensPlanPage</b><br>Test class: org.example.Main$DiscoverSectionTests<br>Test method: Plan Your Visit opens the trip-planning page</td>
+<td></td>
+<td>2</td>
+<td>org.example.Main$DiscoverSectionTests@4667ae56</td></tr>
+<tr>
+<td title='org.example.Main$SearchTests.searchingYellowstoneReturnsResults()'><b>searchingYellowstoneReturnsResults</b><br>Test class: org.example.Main$SearchTests<br>Test method: Searching for Yellowstone opens search results</td>
+<td></td>
+<td>1</td>
+<td>org.example.Main$SearchTests@e25b2fe</td></tr>
+<tr>
+<td title='org.example.Main$HomepageSmokeTests.secureConnectionBannerIsShown()'><b>secureConnectionBannerIsShown</b><br>Test class: org.example.Main$HomepageSmokeTests<br>Test method: Opening the banner explains that HTTPS is secure</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$HomepageSmokeTests@5442a311</td></tr>
+<tr>
+<td title='org.example.Main$HeaderTests.skipLinkTargetsFooter()'><b>skipLinkTargetsFooter</b><br>Test class: org.example.Main$HeaderTests<br>Test method: Skip link targets the footer landmark</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$HeaderTests@548e7350</td></tr>
+<tr>
+<td title='org.example.Main$HeaderTests.skipLinkTargetsMainContent()'><b>skipLinkTargetsMainContent</b><br>Test class: org.example.Main$HeaderTests<br>Test method: Skip link targets the main content landmark</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$HeaderTests@548e7350</td></tr>
+<tr>
+<td title='org.example.Main$FooterTests.socialLinksIncludeOfficialAccounts()'><b>socialLinksIncludeOfficialAccounts</b><br>Test class: org.example.Main$FooterTests<br>Test method: Footer social links cover the official NPS accounts</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$FooterTests@754ba872</td></tr>
+<tr>
+<td title='org.example.Main$FindAParkTests.stateMenuListsAtLeastFiftyStates()'><b>stateMenuListsAtLeastFiftyStates</b><br>Test class: org.example.Main$FindAParkTests<br>Test method: By State lists at least fifty states and territories</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$FindAParkTests@204f30ec</td></tr>
+<tr>
+<td title='org.example.Main$DiscoverSectionTests.threeDiscoverButtonsAreShown()'><b>threeDiscoverButtonsAreShown</b><br>Test class: org.example.Main$DiscoverSectionTests<br>Test method: The discover section shows three section buttons</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$DiscoverSectionTests@4667ae56</td></tr>
+<tr>
+<td title='org.example.Main$HomepageSmokeTests.titleIdentifiesTheNationalParkService()'><b>titleIdentifiesTheNationalParkService</b><br>Test class: org.example.Main$HomepageSmokeTests<br>Test method: The homepage title identifies the National Park Service</td>
+<td></td>
+<td>0</td>
+<td>org.example.Main$HomepageSmokeTests@5442a311</td></tr>
+<tr>
+<td title='org.example.Main$FindAParkTests.yellowstonePageShowsParkName()'><b>yellowstonePageShowsParkName</b><br>Test class: org.example.Main$FindAParkTests<br>Test method: Yellowstone's park page shows the park name</td>
+<td></td>
+<td>3</td>
+<td>org.example.Main$FindAParkTests@204f30ec</td></tr>
+<tr>
+<td title='org.example.Main$SearchTests.yellowstoneResultLinksToThePark()'><b>yellowstoneResultLinksToThePark</b><br>Test class: org.example.Main$SearchTests<br>Test method: A Yellowstone result links to the park</td>
+<td></td>
+<td>5</td>
+<td>org.example.Main$SearchTests@e25b2fe</td></tr>
+</table><p>
+</body>
+</html>
